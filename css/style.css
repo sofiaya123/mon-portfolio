@@ -1,0 +1,350 @@
+/* Style général du texte et largeur de la page. */
+body {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: #f6f3fa;
+  color: #302342;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Bandeau du haut avec le nom du portfolio et le menu. */
+.entete {
+  margin: 20px;
+  padding: 12px 20px;
+  background: #ffffff;
+  border-bottom: 3px solid #4c3475;
+}
+
+/* Apparence de mon nom affiché en haut de page. */
+.nom {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #4c3475;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* Disposition de la liste des liens du menu. */
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  gap: 10px;
+  padding: 0;
+  margin: 0;
+}
+
+/* Apparence de chaque lien du menu. */
+.lien-menu {
+  display: block;
+  padding: 8px 12px;
+  color: #4c3475;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* Apparence du lien qui correspond à la page actuelle. */
+.actif {
+  background: #4c3475;
+  color: #ffffff;
+}
+
+/* Contour visible quand on sélectionne un lien au clavier. */
+a:focus-visible,
+.bouton:focus-visible {
+  outline: 3px solid #9274c3;
+  outline-offset: 3px;
+}
+
+/* Espace autour du contenu principal. */
+main {
+  margin: 20px;
+}
+
+/* Couleur et hauteur de ligne des titres. */
+h1,
+h2,
+h3 {
+  line-height: 1.3;
+  color: #4c3475;
+}
+
+/* Taille du grand titre. */
+h1 {
+  font-size: 38px;
+}
+
+/* Espacement et taille des titres de niveau 2. */
+h2 {
+  margin-top: 32px;
+  font-size: 28px;
+}
+
+/* Carte blanche qui contient le contenu de l'accueil. */
+.accueil {
+  background: #ffffff;
+  padding-bottom: 26px;
+}
+
+/* Bannière violette avec l'image de fond. */
+.banniere-portfolio {
+  height: 160px;
+  background-image: url("../assets/images/banniere.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+/* Photo de profil et texte placés côte à côte. */
+.profil-entete {
+  position: relative;
+  display: flex;
+  gap: 24px;
+  margin-top: -54px;
+  padding: 0px 30px;
+}
+
+/* Zone de texte près de la photo de profil. */
+.accueil-contenu {
+  flex: 1;
+  min-width: 0;
+  padding-top: 62px;
+}
+
+/* Enlève l'espace au-dessus du titre de l'accueil. */
+.accueil-contenu h1 {
+  margin-top: 0;
+}
+
+/* Texte qui présente la formation. */
+.accueil-accroche {
+  margin: -10px 0 12px;
+  color: #4c3475;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Deuxième ligne de la présentation. */
+.accueil-accroche span {
+  display: block;
+  margin-top: 2px;
+  color: #625570;
+  font-size: 15px;
+  font-weight: normal;
+}
+
+/* Taille, forme et ombre de la photo de profil. */
+.photo-profil {
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+}
+
+/* Espace avant le titre « Mon objectif ». */
+.accueil-objectif-titre {
+  margin: 28px 30px 0;
+}
+
+/* Couleur et épaisseur des dates. */
+.date {
+  color: #4c3475;
+  font-weight: bold;
+}
+
+/* Apparence des cartes de contenu avec une bordure à gauche. */
+.section-carte {
+  margin-bottom: 18px;
+  padding: 20px;
+  background: #ffffff;
+  border-left: 5px solid #71569a;
+}
+
+/* Texte et illustration de l'objectif placés côte à côte. */
+.objectif-carte {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin: 0 30px;
+  padding-top: 8px;
+}
+
+/* Le texte prend la place disponible dans la carte objectif. */
+.objectif-texte {
+  flex: 1;
+}
+
+/* Espace autour des boutons d'action sur l'accueil. */
+.accueil-actions {
+  margin: 12px 30px 0;
+}
+
+/* Taille et alignement de l'illustration réseau. */
+.illustration-reseau {
+  display: block;
+  width: 200px;
+  max-width: 30%;
+  height: auto;
+  flex-shrink: 0;
+}
+
+/* Espace autour des captures de projets. */
+.capture-projet {
+  margin: 0 0 20px;
+}
+
+/* Taille et bordure des images de projet. */
+.capture-projet img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #e6dff0;
+}
+
+/* Apparence des boutons principaux. */
+.bouton {
+  display: inline-block;
+  margin: 8px 8px 8px 0;
+  padding: 10px 16px;
+  background: #4c3475;
+  border: 2px solid #4c3475;
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* Décalage vers la droite des listes. */
+ul {
+  padding-left: 22px;
+}
+
+/* Espace entre les éléments d'une liste. */
+li {
+  margin-bottom: 7px;
+}
+
+/* Bandeau de bas de page. */
+footer {
+  margin-top: 30px;
+  padding: 18px 20px;
+  background: #302342;
+  color: #ffffff;
+}
+
+/* Enlève l'espace autour du texte du pied de page. */
+footer p {
+  margin: 0;
+}
+
+/* Couleur des liens dans le pied de page. */
+footer a {
+  color: #ffffff;
+}
+
+/* Taille et centrage de l'aperçu du CV. */
+.cv-apercu {
+  display: block;
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+  margin: 0 auto;
+}
+
+/* Alignement et espacement des boutons liés au CV. */
+.cv-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+/* Enlève les marges des boutons dans la zone CV. */
+.cv-actions .bouton {
+  margin: 0;
+}
+
+/* Ajustements de mise en page pour les écrans étroits. */
+@media (max-width: 650px) {
+  /* Utilise toute la largeur sur petit écran. */
+  body {
+    max-width: none;
+  }
+
+  /* Réduit les marges autour du menu et du contenu. */
+  .entete,
+  main {
+    margin: 10px;
+  }
+
+  /* Réduit la taille du grand titre. */
+  h1 {
+    font-size: 30px;
+  }
+
+  /* Réduit l'espace en bas de la carte d'accueil. */
+  .accueil {
+    padding-bottom: 20px;
+  }
+
+  /* Réduit la hauteur de la bannière. */
+  .banniere-portfolio {
+    height: 112px;
+  }
+
+  /* Place la photo au-dessus du texte sur téléphone. */
+  .profil-entete {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: -44px;
+    padding: 0 20px;
+  }
+
+  /* Le texte utilise toute la largeur disponible. */
+  .accueil-contenu {
+    width: 100%;
+    padding-top: 0;
+  }
+
+  /* Réduit la taille de la photo de profil. */
+  .photo-profil {
+    width: 132px;
+    height: 132px;
+  }
+
+  /* Place le texte et l'illustration l'un sous l'autre. */
+  .objectif-carte {
+    flex-direction: column;
+    align-items: stretch;
+    margin: 0 20px;
+  }
+
+  /* Réduit les marges des boutons de l'accueil. */
+  .accueil-actions {
+    margin: 12px 20px 0;
+  }
+
+  /* Réduit l'illustration et la centre. */
+  .illustration-reseau {
+    width: 150px;
+    max-width: 100%;
+    align-self: center;
+  }
+
+  /* Resserre les liens du menu. */
+  .menu {
+    gap: 4px;
+  }
+
+  /* Réduit l'espace autour de chaque lien du menu. */
+  .lien-menu {
+    padding: 7px 8px;
+  }
+}
+
+/* Réduit les marges du titre de l'objectif. */
+ .accueil-objectif-titre {
+   margin: 22px 20px 0;
+ }
